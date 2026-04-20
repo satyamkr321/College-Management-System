@@ -1,0 +1,335 @@
+[
+    {
+        "student": "saliva",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "MCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "saliva",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "MCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "saliva",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "MCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "varun",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ]
+    },
+    {
+        "student": "doremon",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "doremon",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "doremon",
+        "term": "2nd_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "doremon",
+        "term": "3rd_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "44"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "doremon",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "54"
+            },
+            {
+                "subjectName": "C",
+                "subjectMarks": "54"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "shk faisal",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "",
+                "subjectMarks": ""
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "shk faisal",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "35"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "shk faisal",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C",
+                "subjectMarks": "45"
+            }
+        ],
+        "course": "BCA",
+        "current_semester": "6th_Semester",
+        "academic_year": "2024"
+    },
+    {
+        "student": "",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "75"
+            },
+            {
+                "subjectName": "VS",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "65"
+            }
+        ]
+    },
+    {
+        "student": "NSBBCA_1",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "F#",
+                "subjectMarks": "54"
+            }
+        ]
+    },
+    {
+        "student": "NSBBCA_1",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "F#",
+                "subjectMarks": "53"
+            }
+        ]
+    },
+    {
+        "student": "NSBBCA_2",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "CS",
+                "subjectMarks": "56"
+            },
+            {
+                "subjectName": "Rust",
+                "subjectMarks": "76"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "78"
+            }
+        ]
+    },
+    {
+        "student": "NSBBCA_1",
+        "term": "1st_term",
+        "marks": [
+            {
+                "subjectName": "C++",
+                "subjectMarks": "45"
+            },
+            {
+                "subjectName": "C#",
+                "subjectMarks": "56"
+            },
+            {
+                "subjectName": "F#",
+                "subjectMarks": "45"
+            }
+        ]
+    },
+    {
+        "student": "NSBBCA_1",
+        "term": "2nd_term",
+        "marks": [
+            {
+                "subjectName": "DA",
+                "subjectMarks": "34"
+            },
+            {
+                "subjectName": "C#",
+                "subjectMarks": "56"
+            },
+            {
+                "subjectName": "C++",
+                "subjectMarks": "54"
+            }
+        ]
+    }
+]

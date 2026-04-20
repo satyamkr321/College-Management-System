@@ -1,0 +1,72 @@
+[
+    {
+        "title": "Web Application.",
+        "Assignment_body": "Develop a web application, with a feature to protect the login page with SQL injection attacks.",
+        "course": "MCA",
+        "semester": "6th_Semester",
+        "std_completed": [],
+        "review_pending": [],
+        "submission_date": "2024-06-13"
+    },
+    {
+        "title": "Cryptography Solution",
+        "Assignment_body": "You need to solve a buggy app code.\r\n\r\n#include <stdio.h>\r\n#include <conio.h>\r\n\r\nvoid main()\r\n{\r\n\r\n........\r\n..........\r\n........\r\n...........\r\n........\r\n\r\n\r\n}\r\n\r\nSolve this code. ",
+        "course": "BCA",
+        "semester": "1st_Semester",
+        "std_completed": [
+            "NSBBCA_2"
+        ],
+        "review_pending": [],
+        "submission_date": "2024-06-13"
+    },
+    {
+        "title": "Fix Bugs in web site.",
+        "Assignment_body": "We have a website code, in which you need to fix bugs, The link of the code - www.github.com\/random ",
+        "course": "MCA",
+        "semester": "6th_Semester",
+        "std_completed": [],
+        "review_pending": [],
+        "submission_date": "2024-06-13"
+    },
+    {
+        "title": "Fix Bugs in website.",
+        "Assignment_body": "asdasdasd",
+        "course": "MCA",
+        "semester": "1st_Semester",
+        "std_completed": [],
+        "review_pending": [],
+        "submission_date": "2024-06-07"
+    },
+    {
+        "title": "Fix bugs in website.",
+        "Assignment_body": "asdasdasd",
+        "course": "MCA",
+        "semester": "1st_Semester",
+        "std_completed": [],
+        "review_pending": [],
+        "submission_date": "2024-06-07"
+    },
+    {
+        "title": "Fix",
+        "Assignment_body": "Fix a corrupted website, with code using visual studio code.",
+        "course": "BCA",
+        "semester": "1st_Semester",
+        "std_completed": [
+            "",
+            ""
+        ],
+        "review_pending": [],
+        "submission_date": "2024-06-07"
+    },
+    {
+        "title": "AI Program",
+        "Assignment_body": "Create an AI program which can detect objects, if placed in front of the camera. \r\n\r\nPlease only use python for creating this project, You can use python tensorflow or any other library you would like to use to create it.",
+        "course": "BCA",
+        "semester": "1st_Semester",
+        "std_completed": [
+            "NSBBCA_2"
+        ],
+        "review_pending": [],
+        "submission_date": "2024-06-14"
+    }
+]
